@@ -1,0 +1,11 @@
+{
+  "name": "local-agent-reliability",
+  "private": true,
+  "packageManager": "pnpm@12.3.4",
+  "scripts": {
+    "dev": "pnpm --dir apps/dashboard dev",
+    "build": "pnpm --dir apps/dashboard build",
+    "lint": "pnpm --dir apps/dashboard lint",
+    "typecheck": "pnpm --dir apps/dashboard typecheck"
+  }
+}
