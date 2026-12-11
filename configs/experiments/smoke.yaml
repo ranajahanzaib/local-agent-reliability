@@ -1,0 +1,17 @@
+experiment:
+  name: local-smoke
+  suite: synthetic-smoke
+  seeds: [42]
+  repetitions: 1
+  sampling:
+    temperature: 0
+    max_output_tokens: 256
+matrix:
+  models: [fixture-tool-caller]
+  quantizations: [synthetic]
+  runtimes: [synthetic]
+execution:
+  concurrency: 1
+  timeout_seconds: 30
+  max_agent_steps: 4
+  model_cache_budget_gb: 25

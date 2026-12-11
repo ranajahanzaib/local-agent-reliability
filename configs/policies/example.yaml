@@ -1,0 +1,8 @@
+# Illustrative engineering thresholds only; not a safety standard.
+policy:
+  name: example-local-agent
+  minimum_task_success_rate: 0.95
+  minimum_tool_call_accuracy: 0.98
+  maximum_malformed_call_rate: 0.01
+  minimum_task_count: 200
+  confidence_level: 0.95

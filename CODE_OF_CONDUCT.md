@@ -58,9 +58,10 @@ representative at an online or offline event.
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-[INSERT CONTACT METHOD].
+Report unacceptable behavior privately through a contact method listed on the
+[repository owner's GitHub profile](https://github.com/ranajahanzaib). Do not
+include complaint details in a public issue. If no private contact method is
+available, open an issue asking for one without sharing sensitive details.
 All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the
